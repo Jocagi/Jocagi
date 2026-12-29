@@ -53,7 +53,7 @@ public class Me
 <!--START_SECTION:waka-->
 
 ```txt
-From: 25 October 2020 - To: 28 December 2026
+From: 25 October 2020 - To: 29 December 2026
 
 Total Time: 1,187 hrs 37 mins
 
